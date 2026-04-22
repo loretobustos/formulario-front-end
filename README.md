@@ -49,18 +49,6 @@ El sistema permite registrar usuarios, validarlos, visualizarlos en una lista y 
 
 ---
 
-## 🧱 Estructura del proyecto
-
-```
-/proyecto-formulario
-│
-├── index.html
-├── style.css
-├── app.js
-└── README.md
-```
-
----
 
 ## 🛠️ Tecnologías utilizadas
 
@@ -113,17 +101,6 @@ El proyecto puede visualizarse en GitHub Pages:
 ```
 https://tuusuario.github.io/proyecto-formulario/
 ```
-
----
-
-## 🎥 Video demostrativo (opcional)
-
-Se recomienda incluir un video mostrando:
-
-* Uso del formulario
-* Validaciones en acción
-* Agregar y eliminar elementos
-* Explicación breve del código
 
 ---
 
