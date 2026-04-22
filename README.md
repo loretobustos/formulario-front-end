@@ -94,15 +94,6 @@ y funciones modulares reutilizables.
 
 ---
 
-## 🌐 Despliegue
-
-El proyecto puede visualizarse en GitHub Pages:
-
-```
-https://tuusuario.github.io/proyecto-formulario/
-```
-
----
 
 ## 💡 Posibles mejoras futuras
 
