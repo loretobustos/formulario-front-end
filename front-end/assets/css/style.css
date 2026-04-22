@@ -1,0 +1,140 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Fondo con gradiente animado */
+body {
+  height: 100vh;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Tarjeta 3D */
+form {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(15px);
+  padding: 25px;
+  border-radius: 15px;
+  width: 300px;
+
+  box-shadow: 
+    0 10px 25px rgba(0,0,0,0.3),
+    inset 0 1px 1px rgba(255,255,255,0.2);
+
+  transform: perspective(1000px) rotateX(5deg);
+  transition: all 0.3s ease;
+}
+
+form:hover {
+  transform: perspective(1000px) rotateX(0deg) scale(1.02);
+}
+
+/* Inputs */
+input, select {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  margin-bottom: 15px;
+  border: none;
+  border-radius: 8px;
+  outline: none;
+
+  background: rgba(255,255,255,0.2);
+  color: white;
+
+  box-shadow: inset 0 2px 5px rgba(0,0,0,0.2);
+}
+
+/* Placeholder */
+input::placeholder {
+  color: #ddd;
+}
+
+/* Labels */
+label {
+  color: white;
+  font-size: 0.9em;
+}
+
+/* Botón 3D */
+button {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(145deg, #6a11cb, #2575fc);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+
+  box-shadow: 
+    0 5px 15px rgba(0,0,0,0.3),
+    inset 0 -2px 5px rgba(0,0,0,0.2);
+  
+  transition: all 0.2s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+}
+
+button:active {
+  transform: translateY(2px);
+  box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+}
+
+/* Lista */
+#lista {
+  margin-top: 20px;
+  width: 300px;
+}
+
+/* Items tipo tarjeta */
+.item {
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(10px);
+  padding: 10px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  box-shadow: 
+    0 8px 20px rgba(0,0,0,0.25);
+
+  transform: perspective(800px) rotateY(2deg);
+  transition: all 0.3s ease;
+}
+
+.item:hover {
+  transform: perspective(800px) rotateY(0deg) scale(1.02);
+}
+
+/* Botón eliminar */
+.item button {
+  background: #ff4b5c;
+  padding: 5px 10px;
+  font-size: 0.8em;
+}
+
+/* Errores */
+.error {
+  color: #ffb3b3;
+  font-size: 0.8em;
+}
+
+/* Títulos */
+h2, h3 {
+  color: white;
+  margin-bottom: 15px;
+  text-align: center;
+}
